@@ -96,6 +96,7 @@ This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/25
 - [JMeter Tutorials](https://qaautomation.expert/2023/12/07/jmeter-tutorials/) - By QA Automation Expert.
 - [Web App Load Testing Using Maven Plugins for Apache JMeter, and Analyzing the Results](https://dzone.com/articles/running-load-test-web-app-using-maven-plugins) - By Vincent DABURON.
 - [Performance Testing with JMeter](https://qapractices.com/documentation/performance-testing-with-jmeter/) - A step-by-step guide to designing and running load tests with Apache JMeter.
+- [k6 vs JMeter: We Ran Both](https://aitestingguide.com/jmeter-vs-k6/) - The same 100-user, 30-second test run on JMeter 5.6.3 and k6, with the results and setup.
 
 ## Best Practices
 
