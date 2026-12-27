@@ -129,6 +129,7 @@ This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/25
 - [JMeter Load Testing Center](https://github.com/innogames/ltc) - Online web-application/dashboard to run, monitor and analyze results of load tests using JMeter.
 - [MeterSphere](https://github.com/metersphere/metersphere) - One-stop open-source enterprise-class continuous testing platform, compatible with open-source standards such as JMeter :cn:.
 - [Carrier](https://github.com/carrier-io) - Continuous test execution platform with ability to perform load testing using customized JMeter and Gatling containers.
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) - Test runner that executes JMX plans, or generates JMeter requests from YAML, with pass/fail criteria for CI.
 
 ### Conversion
 
